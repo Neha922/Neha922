@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Neha Yadav 👋
 
-<!--
-**Neha922/Neha922** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MCA student and aspiring Full Stack Developer from Mumbai, India. I like building real, working web applications and I'm open to internships and jobs.
 
-Here are some ideas to get you started:
+## 🛠 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Java, C++, SQL, JavaScript
+- **Frontend:** React.js, Vite, HTML, CSS
+- **Backend:** Node.js, Express.js, Spring Boot
+- **Database:** MongoDB, MySQL
+- **Tools:** Git, GitHub, Vercel, Render
+
+## 🚀 Featured Project
+
+### [JobPortal Application](https://github.com/Neha922/JobPortal-Application)
+A full stack job portal built with the MERN stack.
+
+- Job search and company listings
+- Login and job applications
+- Saved jobs and job alerts
+- Interview preparation and AI mock interview
+
+**Tech:** React, Vite, Node.js, Express, MongoDB
+**Live:** https://job-portal-application-lilac.vercel.app/
+
+## 📫 Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/neha-yadav-dev)
+- [LeetCode](https://leetcode.com/u/Neha_yadav__14/)
+- [HackerRank](https://www.hackerrank.com/profile/nehayadav9987)
+- Email: nehayadav9987@gmail.com
